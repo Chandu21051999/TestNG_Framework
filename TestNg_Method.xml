@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding ="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Annatations">
+    <test name="Run Method">
+        <classes>
+            <class name="com.TestNGDemo.ConfigurationAnnations_1_Datepicker">
+                <methods>
+                    <exclude name="test1_BoostrapDatePicker"/>
+                    <include name="test1_JQueryDatepicker"/>
+
+                </methods>
+            </class>
+            <class name="com.TestNGDemo.ConfigurationAnnatations_2_Listbox"/>
+        </classes>
+
+    </test>
+
+</suite>

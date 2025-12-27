@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding ="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Annatations">
+    <test name="Run Class Annatations">
+        <classes>
+            <class name="com.TestNGDemo.ConfigurationAnnations_1_Datepicker">
+
+            </class>
+            <class name="com.TestNGDemo.ConfigurationAnnatations_2_Listbox"/>
+        </classes>
+
+    </test>
+
+</suite>
